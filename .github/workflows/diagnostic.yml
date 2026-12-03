@@ -1,0 +1,11 @@
+name: CI account diagnostic
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - name: Verify runner execution
+        run: echo CI_DIAGNOSTIC_OK
